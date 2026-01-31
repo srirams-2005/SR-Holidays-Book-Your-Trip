@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-image: url(./vecteezy_panda-resting-on-a-wooden-fence-in-a-vibrant-autumn-forest_53210538.jpeg);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    
+}
+header{
+    justify-content: end;
+    text-decoration: none;
+    display: flex;
+    padding: 30px;
+}
